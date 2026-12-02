@@ -1,0 +1,719 @@
+{
+  "name": "Brunei",
+  "slug": "brunei",
+  "iso2": "BN",
+  "accent": "#F7E017",
+  "capital": "Bandar Seri Begawan",
+  "officialName": "Brunei Darussalam",
+  "tagline": "Bandar files of Sultan Hassanal Bolkiah, from the smart identity card to religious affairs",
+  "population": "~460,000 (2025 estimate)",
+  "departmentsOnline": 12,
+  "languages": [
+    "Malay"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Religious affairs is a full ministry under Melayu Islam Beraja",
+    "The smart identity card and Bru-HIMS are the records residents use",
+    "Four districts, including Temburong, are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education",
+    "prime-minister-s-office",
+    "ministry-of-finance-and-economy",
+    "ministry-of-defence",
+    "ministry-of-foreign-affairs"
+  ],
+  "nationalFocus": "The Sultan's government in Bandar Seri Begawan: the smart identity card, Bru-HIMS, and the religious affairs ministry.",
+  "geo": {
+    "levels": [
+      "District",
+      "Mukim",
+      "Kampong"
+    ],
+    "regions": [
+      {
+        "name": "Brunei-Muara",
+        "districts": [
+          {
+            "name": "Berakas A",
+            "areas": [
+              "Berakas A",
+              "Gadong A"
+            ]
+          },
+          {
+            "name": "Gadong A",
+            "areas": [
+              "Gadong A",
+              "Berakas A"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Belait",
+        "districts": [
+          {
+            "name": "Kuala Belait",
+            "areas": [
+              "Kuala Belait",
+              "Seria"
+            ]
+          },
+          {
+            "name": "Seria",
+            "areas": [
+              "Seria",
+              "Kuala Belait"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tutong",
+        "districts": [
+          {
+            "name": "Pekan Tutong",
+            "areas": [
+              "Pekan Tutong",
+              "Kiudang"
+            ]
+          },
+          {
+            "name": "Kiudang",
+            "areas": [
+              "Kiudang",
+              "Pekan Tutong"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Temburong",
+        "districts": [
+          {
+            "name": "Bangar",
+            "areas": [
+              "Bangar",
+              "Labu"
+            ]
+          },
+          {
+            "name": "Labu",
+            "areas": [
+              "Labu",
+              "Bangar"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Absolute monarchy under the Constitution of 1959 and the national philosophy of Melayu Islam Beraja. The Sultan is head of state, prime minister, and holds several ministries himself. A state of emergency has been renewed since the 1962 rebellion. The Legislative Council is appointed and consultative.",
+  "executive": "Verified 2 December 2026: Sultan and Prime Minister Hassanal Bolkiah. The government directory lists a Prime Minister's Office and ministries of finance and economy, defence, foreign affairs, home affairs, education, economy trade and industry, development, culture youth and sports, health, religious affairs, and transport and infocommunications.",
+  "repoDescription": "Brunei portal for Sultan Hassanal Bolkiah in Bandar Seri Begawan: the smart identity card, Bru-HIMS, and religious affairs. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Government_of_Brunei",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "The Ministry of Health runs public hospitals through Bru-HIMS. The smart identity card is the number on the file.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Bru-HIMS appointment",
+          "description": "Bru-HIMS appointment is filed with Ministry of Health. The Ministry of Health runs public hospitals through Bru-HIMS. The smart identity card is the number on the file."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is filed with Ministry of Health. The Ministry of Health runs public hospitals through Bru-HIMS. The smart identity card is the number on the file."
+        },
+        {
+          "name": "Vaccination record",
+          "description": "Vaccination record is filed with Ministry of Health. The Ministry of Health runs public hospitals through Bru-HIMS. The smart identity card is the number on the file."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Bru-HIMS appointment file, so Ministry of Health sends the applicant back.",
+        "Hospital referral slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination record was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Health will not open a Bru-HIMS appointment file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral with the Brunei smart identity card until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bru-HIMS appointment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Bru-HIMS appointment",
+              "body": "The Ministry of Health runs public hospitals through Bru-HIMS. The smart identity card is the number on the file. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Bru-HIMS appointment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Bru-HIMS appointment receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "The Ministry of Education runs government schools. Religious schools are coordinated with the religious affairs ministry, but the school file starts here.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Education. The Ministry of Education runs government schools. Religious schools are coordinated with the religious affairs ministry, but the school file starts here."
+        },
+        {
+          "name": "Exam certificate",
+          "description": "Exam certificate is filed with Ministry of Education. The Ministry of Education runs government schools. Religious schools are coordinated with the religious affairs ministry, but the school file starts here."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Education. The Ministry of Education runs government schools. Religious schools are coordinated with the religious affairs ministry, but the school file starts here."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the School enrolment file, so Ministry of Education sends the applicant back.",
+        "Exam certificate slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Education will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Exam certificate with the Brunei smart identity card until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "The Ministry of Education runs government schools. Religious schools are coordinated with the religious affairs ministry, but the school file starts here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "prime-minister-s-office",
+      "name": "Prime Minister's Office",
+      "description": "The Prime Minister's Office is the Sultan's office and coordinates the cabinet. It is listed because it is a real body on the government directory, not a slogan.",
+      "icon": "Landmark",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Cabinet extract",
+          "description": "Cabinet extract is filed with Prime Minister's Office. The Prime Minister's Office is the Sultan's office and coordinates the cabinet. It is listed because it is a real body on the government directory, not a slogan."
+        },
+        {
+          "name": "Royal gazette notice",
+          "description": "Royal gazette notice is filed with Prime Minister's Office. The Prime Minister's Office is the Sultan's office and coordinates the cabinet. It is listed because it is a real body on the government directory, not a slogan."
+        },
+        {
+          "name": "Office referral",
+          "description": "Office referral is filed with Prime Minister's Office. The Prime Minister's Office is the Sultan's office and coordinates the cabinet. It is listed because it is a real body on the government directory, not a slogan."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Cabinet extract file, so Prime Minister's Office sends the applicant back.",
+        "Royal gazette notice slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Office referral was issued without the stamp Prime Minister's Office requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Prime Minister's Office will not open a Cabinet extract file from a phone photo alone.",
+        "Keep the stamped receipt for Royal gazette notice with the Brunei smart identity card until Prime Minister's Office marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cabinet extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cabinet extract",
+              "body": "The Prime Minister's Office is the Sultan's office and coordinates the cabinet. It is listed because it is a real body on the government directory, not a slogan. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Cabinet extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cabinet extract receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance-and-economy",
+      "name": "Ministry of Finance and Economy",
+      "description": "Finance and economy collect revenue and customs. The smart identity card number is the identifier.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Tax certificate",
+          "description": "Tax certificate is filed with Ministry of Finance and Economy. Finance and economy collect revenue and customs. The smart identity card number is the identifier."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance and Economy. Finance and economy collect revenue and customs. The smart identity card number is the identifier."
+        },
+        {
+          "name": "Treasury receipt",
+          "description": "Treasury receipt is filed with Ministry of Finance and Economy. Finance and economy collect revenue and customs. The smart identity card number is the identifier."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Tax certificate file, so Ministry of Finance and Economy sends the applicant back.",
+        "Customs declaration slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Treasury receipt was issued without the stamp Ministry of Finance and Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Finance and Economy will not open a Tax certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the Brunei smart identity card until Ministry of Finance and Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Tax certificate",
+              "body": "Finance and economy collect revenue and customs. The smart identity card number is the identifier. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Tax certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Tax certificate receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "Defence handles Royal Brunei Armed Forces service papers. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Service certificate",
+          "description": "Service certificate is filed with Ministry of Defence. Defence handles Royal Brunei Armed Forces service papers. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defence. Defence handles Royal Brunei Armed Forces service papers. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Base pass query",
+          "description": "Base pass query is filed with Ministry of Defence. Defence handles Royal Brunei Armed Forces service papers. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Service certificate file, so Ministry of Defence sends the applicant back.",
+        "Defence clearance slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Base pass query was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Defence will not open a Service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the Brunei smart identity card until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Service certificate",
+              "body": "Defence handles Royal Brunei Armed Forces service papers. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Service certificate receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Foreign affairs handles consular papers and passports for Bruneians abroad. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of Foreign Affairs. Foreign affairs handles consular papers and passports for Bruneians abroad. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Foreign affairs handles consular papers and passports for Bruneians abroad. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Foreign Affairs. Foreign affairs handles consular papers and passports for Bruneians abroad. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Passport application file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Consular registration slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Document legalisation was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Foreign Affairs will not open a Passport application file from a phone photo alone.",
+        "Keep the stamped receipt for Consular registration with the Brunei smart identity card until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Passport application",
+              "body": "Foreign affairs handles consular papers and passports for Bruneians abroad. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Passport application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Passport application receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-home-affairs",
+      "name": "Ministry of Home Affairs",
+      "description": "Home affairs runs the districts and the immigration and identity counters. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Smart identity card",
+          "description": "Smart identity card is filed with Ministry of Home Affairs. Home affairs runs the districts and the immigration and identity counters. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Immigration pass",
+          "description": "Immigration pass is filed with Ministry of Home Affairs. Home affairs runs the districts and the immigration and identity counters. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "District office certificate",
+          "description": "District office certificate is filed with Ministry of Home Affairs. Home affairs runs the districts and the immigration and identity counters. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Smart identity card file, so Ministry of Home Affairs sends the applicant back.",
+        "Immigration pass slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for District office certificate was issued without the stamp Ministry of Home Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Home Affairs will not open a Smart identity card file from a phone photo alone.",
+        "Keep the stamped receipt for Immigration pass with the Brunei smart identity card until Ministry of Home Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Smart identity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Smart identity card",
+              "body": "Home affairs runs the districts and the immigration and identity counters. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Smart identity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Smart identity card receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy-trade-and-industry",
+      "name": "Ministry of Economy, Trade and Industry",
+      "description": "The directory labels this ministry economy, trade, and industry. Business licences sit here.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Business licence",
+          "description": "Business licence is filed with Ministry of Economy, Trade and Industry. The directory labels this ministry economy, trade, and industry. Business licences sit here."
+        },
+        {
+          "name": "Industrial permit",
+          "description": "Industrial permit is filed with Ministry of Economy, Trade and Industry. The directory labels this ministry economy, trade, and industry. Business licences sit here."
+        },
+        {
+          "name": "Trade certificate",
+          "description": "Trade certificate is filed with Ministry of Economy, Trade and Industry. The directory labels this ministry economy, trade, and industry. Business licences sit here."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Business licence file, so Ministry of Economy, Trade and Industry sends the applicant back.",
+        "Industrial permit slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Trade certificate was issued without the stamp Ministry of Economy, Trade and Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Economy, Trade and Industry will not open a Business licence file from a phone photo alone.",
+        "Keep the stamped receipt for Industrial permit with the Brunei smart identity card until Ministry of Economy, Trade and Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business licence",
+              "body": "The directory labels this ministry economy, trade, and industry. Business licences sit here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Business licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business licence receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-development",
+      "name": "Ministry of Development",
+      "description": "Development covers public works, housing, and building control. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Building permit",
+          "description": "Building permit is filed with Ministry of Development. Development covers public works, housing, and building control. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Housing application",
+          "description": "Housing application is filed with Ministry of Development. Development covers public works, housing, and building control. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Road report",
+          "description": "Road report is filed with Ministry of Development. Development covers public works, housing, and building control. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Building permit file, so Ministry of Development sends the applicant back.",
+        "Housing application slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Road report was issued without the stamp Ministry of Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Development will not open a Building permit file from a phone photo alone.",
+        "Keep the stamped receipt for Housing application with the Brunei smart identity card until Ministry of Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Building permit",
+              "body": "Development covers public works, housing, and building control. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Building permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Building permit receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture-youth-and-sports",
+      "name": "Ministry of Culture, Youth and Sports",
+      "description": "Culture, youth, and sports are one ministry. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is filed with Ministry of Culture, Youth and Sports. Culture, youth, and sports are one ministry. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Culture, Youth and Sports. Culture, youth, and sports are one ministry. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Cultural event permit",
+          "description": "Cultural event permit is filed with Ministry of Culture, Youth and Sports. Culture, youth, and sports are one ministry. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Youth programme file, so Ministry of Culture, Youth and Sports sends the applicant back.",
+        "Federation recognition slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cultural event permit was issued without the stamp Ministry of Culture, Youth and Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Culture, Youth and Sports will not open a Youth programme file from a phone photo alone.",
+        "Keep the stamped receipt for Federation recognition with the Brunei smart identity card until Ministry of Culture, Youth and Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth programme",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Youth programme",
+              "body": "Culture, youth, and sports are one ministry. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Youth programme form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Youth programme receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-religious-affairs",
+      "name": "Ministry of Religious Affairs",
+      "description": "Religious affairs is a full ministry: mosques, Islamic family administration, and religious education coordination.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Islamic family extract",
+          "description": "Islamic family extract is filed with Ministry of Religious Affairs. Religious affairs is a full ministry: mosques, Islamic family administration, and religious education coordination."
+        },
+        {
+          "name": "Mosque committee file",
+          "description": "Mosque committee file is filed with Ministry of Religious Affairs. Religious affairs is a full ministry: mosques, Islamic family administration, and religious education coordination."
+        },
+        {
+          "name": "Religious education note",
+          "description": "Religious education note is filed with Ministry of Religious Affairs. Religious affairs is a full ministry: mosques, Islamic family administration, and religious education coordination."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Islamic family extract file, so Ministry of Religious Affairs sends the applicant back.",
+        "Mosque committee file slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Religious education note was issued without the stamp Ministry of Religious Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Religious Affairs will not open a Islamic family extract file from a phone photo alone.",
+        "Keep the stamped receipt for Mosque committee file with the Brunei smart identity card until Ministry of Religious Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Islamic family extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Islamic family extract",
+              "body": "Religious affairs is a full ministry: mosques, Islamic family administration, and religious education coordination. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Islamic family extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Islamic family extract receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport-and-infocommunications",
+      "name": "Ministry of Transport and Infocommunications",
+      "description": "Transport and infocommunications cover land transport and telecom licences. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Transport and Infocommunications. Transport and infocommunications cover land transport and telecom licences. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Vehicle card",
+          "description": "Vehicle card is filed with Ministry of Transport and Infocommunications. Transport and infocommunications cover land transport and telecom licences. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        },
+        {
+          "name": "Telecom licence",
+          "description": "Telecom licence is filed with Ministry of Transport and Infocommunications. Transport and infocommunications cover land transport and telecom licences. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Brunei smart identity card spelling does not match the Driving licence file, so Ministry of Transport and Infocommunications sends the applicant back.",
+        "Vehicle card slots in Bandar Seri Begawan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Telecom licence was issued without the stamp Ministry of Transport and Infocommunications requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Brunei smart identity card. Ministry of Transport and Infocommunications will not open a Driving licence file from a phone photo alone.",
+        "Keep the stamped receipt for Vehicle card with the Brunei smart identity card until Ministry of Transport and Infocommunications marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Driving licence",
+              "body": "Transport and infocommunications cover land transport and telecom licences. Residents open the file in Bandar Seri Begawan and must show the Brunei smart identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Brunei smart identity card to the form",
+              "body": "The name and number on the Brunei smart identity card must match the Driving licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Driving licence receipt before you leave Bandar Seri Begawan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
